@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pisagol — Kuralı sen yaz, maçı Pisagol izlesin</title>
+<meta name="claude:search" content="Pisagol tanıtım ve sonuç sitesi: kendi kurallarınla çalışan futbol tahmin modeli. WinwayStats sitesinin koyu yeşil tasarım diliyle; nasıl çalışır adımları, kural kartları, bir maçın örnek akışı, bütün modellerin canlı istatistikleri, örnek modellerin grafikleri, isimsiz sıralama, paketler ve sık sorulan sorular.">
+<meta name="description" content="Pisagol, senin belirlediğin lig, skor, dakika, oran ve gol beklentisi koşullarıyla çalışan tahmin modelidir. Bütün modellerin sonuçları burada, silinmeden. WinwayStats uygulamasında; gerçek para yok, 18+.">
+<meta name="theme-color" content="#0b110c">
+<link rel="canonical" href="https://pisagol.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pisagol">
+<meta property="og:title" content="Pisagol — Kuralı sen yaz, maçı Pisagol izlesin">
+<meta property="og:description" content="Kendi kurallarınla çalışan tahmin modeli. Bütün modellerin sonuçları, silinmeden. Gerçek para yok, 18+.">
+<meta property="og:url" content="https://pisagol.com/">
+<meta property="og:image" content="https://pisagol.com/img/logo.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preload" as="font" type="font/woff2" href="fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="ortak.css?v=0cf00b5fde">
+<link rel="stylesheet" href="ana.css?v=3c35686583">
+<link rel="stylesheet" href="pisagol.css?v=c66d871080">
+</head>
+<body>
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="img/logo.jpg" alt="" width="34" height="34"><span>PISA<b>GOL</b></span></a>
+  <nav class="links"><a href="#nasil">Nasıl çalışır</a><a href="#sonuclar">Sonuçlar</a><a href="#ornekler">Örnek modeller</a><a href="#sss">Sorular</a></nav>
+  <div class="nav-right">
+    <a class="btn btn-sm magnet" href="#indir"><span class="uzun">Uygulamayı indir</span><span class="kisa">İndir</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-open="Menü" data-close="Kapat"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><div class="menu-in">
+  <div class="menu-main">
+    <a href="#nasil"><b>Nasıl çalışır</b><span>Kuralı yaz, Pisagol izlesin</span></a>
+    <a href="#sonuclar"><b>Sonuçlar</b><span>Bütün modellerin sayıları</span></a>
+    <a href="#ornekler"><b>Örnek modeller</b><span>Başlangıçtan bugüne grafikler</span></a>
+    <a href="#siralama"><b>Sıralama</b><span>Ayın ilk 10 modeli</span></a>
+  </div>
+  <div class="menu-cols">
+    <div><h3>Pisagol</h3><a href="#kurallar">Kuralların dili</a><a href="#mac">Bir maçı nasıl izler</a><a href="#paketler">Paketler</a><a href="#sss">Sık sorulanlar</a></div>
+    <div><h3>WinwayStats</h3><a href="https://winwaystats.com/">winwaystats.com</a><a href="https://winwaystats.com/durusumuz">Duruşumuz</a><a href="https://winwaystats.com/gizlilik">Gizlilik</a><a href="https://winwaystats.com/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a></div>
+  </div>
+</div></div>
+
+<main id="top">
+  <!-- GİRİŞ -->
+  <section class="hero">
+    <svg class="pitch" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="1.4">
+        <rect x="40" y="40" width="1120" height="680" rx="6"/>
+        <line x1="600" y1="40" x2="600" y2="720"/>
+        <circle cx="600" cy="380" r="92"/>
+        <rect x="40" y="215" width="170" height="330"/>
+        <rect x="990" y="215" width="170" height="330"/>
+        <rect x="40" y="300" width="62" height="160"/>
+        <rect x="1098" y="300" width="62" height="160"/>
+        <path d="M210 315 A92 92 0 0 1 210 445"/>
+        <path d="M990 315 A92 92 0 0 0 990 445"/>
+      </g>
+    </svg>
+    <div class="xg" aria-hidden="true">
+      <span style="--x:6%;--y:18%;--d:0">İY 0,5 Üst</span>
+      <span style="--x:84%;--y:12%;--d:1">27'</span>
+      <span style="--x:10%;--y:78%;--d:2">0-0</span>
+      <span style="--x:90%;--y:70%;--d:3">1,80–2,50</span>
+      <span style="--x:48%;--y:90%;--d:4">xG 1,34</span>
+    </div>
+
+    <div class="hero-copy">
+      <div class="pill reveal"><span class="dot"></span> WinwayStats içinde · Gerçek para yok · 18+</div>
+      <h1 class="reveal">Kuralı sen yaz.<br><span class="grad">Maçı Pisagol</span><br>izlesin.</h1>
+      <p class="lead reveal">Pisagol, senin belirlediğin koşullarla çalışan tahmin modelidir. Ligi, skoru, dakikayı, oran aralığını ve gol beklentisini sen seçersin. Koşullar oluştuğu an tahmini Pisagol açar ve sonucu olduğu gibi kaydeder.</p>
+      <div class="cta reveal">
+        <a class="btn magnet" href="https://apps.apple.com/app/id6830619789" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>App Store</a>
+        <a class="btn btn-ghost magnet" href="https://play.google.com/store/apps/details?id=com.winwaystats.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8 13.7 12 4 21.2c-.4-.2-.7-.7-.7-1.2V4c0-.5.3-1 .7-1.2zm10.8 10.3 2.6 2.6-11 6.3 8.4-8.9zm3.8-3.9 2.6 1.5c.9.5.9 1.9 0 2.4l-2.6 1.5-2.9-2.6 2.9-2.8zM6.4 1.9l11 6.3-2.6 2.6-8.4-8.9z"/></svg>Google Play</a>
+      </div>
+      <div class="live reveal" id="pisLive" hidden>
+        <span class="dot"></span>
+        <span>Şu an <b data-k="genel.model_aktif">–</b> model çalışıyor · <b data-k="genel.tahmin">–</b> tahmin sonuçlandı</span>
+      </div>
+    </div>
+
+    <div class="hero-stage" id="stage">
+      <div class="phone tilt" id="heroPhone">
+        <div class="phone-screen"><img src="img/pisagol.webp" alt="Pisagol ekranı" width="900" height="1889"></div>
+        <div class="phone-glare"></div>
+      </div>
+      <div class="chip c1" data-depth="1.6"><small>Kural</small><b>İY 0,5 Üst</b><em>0-0 · 20–35. dakika</em></div>
+      <div class="chip c2" data-depth="2.4"><span class="ok">✓</span><div><small>Koşullar oluştu</small><b class="green">Tahmin açıldı · 27'</b></div></div>
+      <div class="chip c3" data-depth="1.1"><small>İlk yarı gol beklentisi</small><b>1,34</b><em>eşik 1,20</em></div>
+      <div class="chip c4" data-depth="2.0"><small>Oran aralığı</small><div class="odds"><i>en az<br><b>1,80</b></i><i>şu an<br><b>1,92</b></i><i>en çok<br><b>2,50</b></i></div></div>
+    </div>
+    <a class="scroll-hint" href="#bant" aria-label="Aşağı kaydır"><span></span></a>
+  </section>
+
+  <!-- KAYAN BANT -->
+  <section class="band" id="bant" aria-label="Özellikler">
+    <div class="marquee"><div class="track">
+      <span>Kendi kuralların</span><i>●</i><span>9 tahmin türü</span><i>●</i><span>Lig, takım ya da maç seçimi</span><i>●</i><span>Skor · dakika · oran aralığı</span><i>●</i><span>Gol beklentisi eşiği</span><i>●</i><span>Bütçe sınırları</span><i>●</i><span>Anlık bildirim</span><i>●</i><span>Pisagol sıralaması</span><i>●</i>
+      <span>Kendi kuralların</span><i>●</i><span>9 tahmin türü</span><i>●</i><span>Lig, takım ya da maç seçimi</span><i>●</i><span>Skor · dakika · oran aralığı</span><i>●</i><span>Gol beklentisi eşiği</span><i>●</i><span>Bütçe sınırları</span><i>●</i><span>Anlık bildirim</span><i>●</i><span>Pisagol sıralaması</span><i>●</i>
+    </div></div>
+  </section>
+
+  <!-- NEDİR: harf harf -->
+  <section class="akrostis" id="nedir">
+    <div class="ak-ust">
+      <p class="eyebrow">Pisagol nedir?</p>
+      <div class="ak-kelime" id="akKelime" aria-hidden="true"><span data-i="0">P</span><span data-i="1">İ</span><span data-i="2">S</span><span data-i="3">A</span><span data-i="4">G</span><span data-i="5">O</span><span data-i="6">L</span></div>
+      <p class="ak-slogan">Stratejini risk almadan test et.</p>
+    </div>
+    <ol class="ak-liste" id="akListe"><li data-i="0"><b>P</b><p><strong>P</strong>lanını kur.</p></li><li data-i="1"><b>İ</b><p><strong>İ</strong>statistiklerini seç.</p></li><li data-i="2"><b>S</b><p><strong>S</strong>enaryonu belirle.</p></li><li data-i="3"><b>A</b><p><strong>A</strong>radığın koşulları tanımla.</p></li><li data-i="4"><b>G</b><p><strong>G</strong>erçek maçlarda dene.</p></li><li data-i="5"><b>O</b><p><strong>O</strong>tomatik takibi Pisagol’e bırak.</p></li><li data-i="6"><b>L</b><p><strong>L</strong>igini seç, sonuçları gör.</p></li></ol>
+  </section>
+
+  <!-- NASIL ÇALIŞIR -->
+  <section class="story" id="nasil">
+    <div class="story-steps">
+      <p class="eyebrow reveal">Nasıl çalışır</p>
+      <article class="step" data-shot="adim">
+        <span class="num">01</span>
+        <h2>Maçları seç</h2>
+        <p>Otomatik analizde ligleri ya da takımları seçersin, Pisagol onların maçlarını kendisi takip eder. Karşılaşma seçiminde yalnızca işaretlediğin maçlara bakar.</p>
+        <img class="step-shot" src="img/adim.webp" alt="" width="900" height="1889" loading="lazy">
+      </article>
+      <article class="step" data-shot="adim">
+        <span class="num">02</span>
+        <h2>Koşulları yaz</h2>
+        <p>Hangi tahmin, hangi skorda, hangi dakikalarda, hangi oran aralığında açılsın? Gol beklentisi için alt sınır koyabilir, her tahmine ne kadar coin ayrılacağını belirlersin.</p>
+        <img class="step-shot" src="img/adim.webp" alt="" width="900" height="1889" loading="lazy">
+      </article>
+      <article class="step" data-shot="pisagol">
+        <span class="num">03</span>
+        <h2>Pisagol izler, tahmini açar</h2>
+        <p>Analiz maçtan en çok 36 saat önce hazırlanır. Maç sırasında koşulların hepsi bir araya geldiği an tahmin açılır; zil açıksa telefonuna bildirim gelir.</p>
+        <img class="step-shot" src="img/pisagol.webp" alt="" width="900" height="1889" loading="lazy">
+      </article>
+      <article class="step" data-shot="ornek">
+        <span class="num">04</span>
+        <h2>Sonuçları olduğu gibi gör</h2>
+        <p>Açılan tahmin değiştirilemez, kaybedilen tahmin gizlenemez. Modelinin bütün geçmişini görür, kurallarını veriyle karşılaştırırsın.</p>
+        <img class="step-shot" src="img/ornek.webp" alt="" width="900" height="1889" loading="lazy">
+      </article>
+    </div>
+    <div class="story-stage">
+      <div class="phone phone-sticky" id="storyPhone">
+        <div class="phone-screen">
+          <img data-key="adim" class="on" src="img/adim.webp" alt="" width="900" height="1889">
+          <img data-key="pisagol" src="img/pisagol.webp" alt="" width="900" height="1889" loading="lazy">
+          <img data-key="ornek" src="img/ornek.webp" alt="" width="900" height="1889" loading="lazy">
+        </div>
+        <div class="phone-glare"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KURALLARIN DİLİ -->
+  <section class="rules" id="kurallar">
+    <p class="eyebrow reveal">Kuralların dili</p>
+    <h2 class="reveal">Bir kural, dört soru</h2>
+    <p class="sub reveal">Her tahmin türü için en fazla dört durum yazarsın. Her durum, o tahmini kendi skor, dakika ve oran koşuluna bağlar.</p>
+    <div class="cards">
+      <div class="card tiltc reveal"><div class="ic">?</div><h3>Ne tahmin edilsin?</h3><p>İlk yarı 0,5 · 1,5 · 2,5 Üst ya da maç sonu 0,5 · 1 · 1,5 · 2 · 2,5 · 3 Üst.</p></div>
+      <div class="card tiltc reveal"><div class="ic">0-0</div><h3>Hangi skorda?</h3><p>Maç golsüzken mi, bir golden sonra mı? İlk yarıda mı, ikinci yarıda mı?</p></div>
+      <div class="card tiltc reveal"><div class="ic">'</div><h3>Hangi dakika ve oranda?</h3><p>Tahmin, belirlediğin dakika aralığında ve oran istediğin aralığa geldiğinde açılır.</p></div>
+      <div class="card tiltc reveal"><div class="ic">xG</div><h3>Hangi maçlarda?</h3><p>Maç öncesi gol beklentisi belirlediğin sınırın altındaysa model o maçta tahmin açmaz.</p></div>
+    </div>
+  </section>
+
+  <!-- BİR MAÇ -->
+  <section class="mac" id="mac">
+    <div class="mac-copy">
+      <p class="eyebrow reveal">Bir maçı nasıl izler</p>
+      <h2 class="reveal">Maçtan önce hesap, <span class="grad">maç sırasında sabır.</span></h2>
+      <p class="reveal">Pisagol her maç için önce bir gol beklentisi hesaplar: takımların geçmiş maçları, ligin ortalaması ve iki takımın aralarındaki maçlar bu hesaba girer.</p>
+      <p class="reveal">Maç başladığında beklenti yerinde durur; Pisagol senin kuralındaki skoru, dakikayı ve oranı bekler. Üçü bir araya gelmeden tahmin açılmaz.</p>
+      <p class="mini reveal">Yandaki akış, kuralın nasıl işlediğini gösteren temsili bir örnektir.</p>
+    </div>
+    <ol class="akis reveal">
+      <li><span>Maçtan 36 saat önce</span><b>Analiz hazır</b><em>Maç sonu gol beklentisi 2,90 · ilk yarı 1,34</em></li>
+      <li><span>Kural</span><b>İlk yarı 0,5 Üst</b><em>0-0 · 20–35. dakika · oran 1,80–2,50 · beklenti en az 1,20</em></li>
+      <li><span>14. dakika</span><b>Bekliyor</b><em>Skor 0-0, oran 1,62: aralığın altında</em></li>
+      <li class="on"><span>27. dakika</span><b>Tahmin açıldı</b><em>Skor 0-0, oran 1,92: koşulların hepsi oluştu</em></li>
+      <li><span>38. dakika</span><b>Gol</b><em>Tahmin sonuçlandı ve modelin geçmişine yazıldı</em></li>
+    </ol>
+  </section>
+
+  <!-- SONUÇLAR -->
+  <section class="sonuc" id="sonuclar">
+    <div class="sonuc-head">
+      <p class="eyebrow reveal">Sonuçlar</p>
+      <h2 class="reveal">Bütün modeller, bütün tahminler. <span class="grad">Silinmeden.</span></h2>
+      <p class="reveal">Kullanıcıların kurduğu bütün Pisagol modellerinin sonuçlanan tahminleri. Sayılar sunucudan her 10 dakikada bir yenilenir.</p>
+    </div>
+    <div class="kpi reveal">
+      <div><b data-k="genel.model_aktif">–</b><span>çalışan model</span></div>
+      <div><b data-k="genel.tahmin">–</b><span>sonuçlanan tahmin</span></div>
+      <div><b data-k="genel.kazanma">–</b><span>kazanma oranı (iadeler hariç)</span></div>
+      <div><b data-k="genel.oran">–</b><span>ortalama oran</span></div>
+      <div><b data-k="genel.net">–</b><span>net sonuç (coin)</span></div>
+    </div>
+    <div class="turlar reveal">
+      <div class="tur-baslik"><span>Tahmin türü</span><span>Tahmin</span><span>Kazanma oranı</span><span>Ort. oran</span><span>Net</span></div>
+      <div id="turlar"></div>
+    </div>
+    <p class="mini reveal" id="guncel"></p>
+    <p class="uyari reveal">Coin gerçek para değildir, satın alınamaz ve paraya çevrilemez. Geçmiş sonuçlar sonraki sonuçlar hakkında bilgi vermez.</p>
+  </section>
+
+  <!-- ÖRNEK MODELLER -->
+  <section class="ornekler" id="ornekler">
+    <p class="eyebrow reveal">Örnek modeller</p>
+    <h2 class="reveal">Başlangıçtan bugüne, gün gün.</h2>
+    <p class="sub reveal">Kurulumda örnek olarak gösterilen üç model. Örnek Pisagol'ün kuralları uygulamada herkese açıktır; kurulumda başlangıç noktası yapıp değiştirebilirsin.</p>
+    <div class="om-grid" id="omGrid"></div>
+    <p class="mini reveal">Grafik: o güne kadarki net coin sonucu. Örnek Pisagol'ün 2 Aralık öncesi sonuçları, kurallarının kopyalandığı modelin aynı kurallarla açtığı tahminlerdir.</p>
+  </section>
+
+  <!-- SIRALAMA -->
+  <section class="sira" id="siralama">
+    <p class="eyebrow reveal">Pisagol sıralaması</p>
+    <h2 class="reveal">Ayın ilk 10 modeli</h2>
+    <p class="sub reveal">Puana göre sıralanır; ayda en az 10 tahmin gerekir. Modeller burada isimsiz gösterilir. Pisagol sıralamasında ödül yoktur.</p>
+    <div class="tabs reveal" role="tablist">
+      <button type="button" role="tab" id="tabBu" aria-selected="true">Bu ay</button>
+      <button type="button" role="tab" id="tabGecen" aria-selected="false">Geçen ay</button>
+    </div>
+    <div class="sira-tablo reveal">
+      <div class="sira-satir bas"><span>Sıra</span><span>Tahmin</span><span>Kazanan / kaybeden</span><span>Net</span><span>Puan</span></div>
+      <div id="siraRows"></div>
+    </div>
+  </section>
+
+  <!-- DEĞİŞMEZ KURALLAR -->
+  <section class="rules" id="ilkeler">
+    <h2 class="reveal">Değişmez kurallar</h2>
+    <div class="cards">
+      <div class="card tiltc reveal"><div class="ic">₵</div><h3>Gerçek para yok</h3><p>Pisagol WinwayStats coin'iyle çalışır. Coin satın alınamaz, satılamaz, paraya çevrilemez.</p></div>
+      <div class="card tiltc reveal"><div class="ic">↺</div><h3>Her ay yeniden</h3><p>Her ayın 1'inde hesabına 50.000 coin tanımlanır.</p></div>
+      <div class="card tiltc reveal"><div class="ic">◎</div><h3>Geçmiş silinmez</h3><p>Açılan tahmin değiştirilemez, kaybedilen tahmin gizlenemez.</p></div>
+      <div class="card tiltc reveal"><div class="ic">★</div><h3>Ödül sıralamasının dışında</h3><p>Pisagol'ün tahminleri aylık ödül sıralamasına girmez; modellerin kendi sıralaması vardır.</p></div>
+    </div>
+  </section>
+
+  <!-- PAKETLER -->
+  <section class="paket" id="paketler">
+    <p class="eyebrow reveal">Paketler</p>
+    <h2 class="reveal">Kaç model çalıştırabilirsin?</h2>
+    <div class="stats paket-stats">
+      <div class="stat reveal"><b data-count="11">0</b><span>gün ücretsiz deneme</span></div>
+      <div class="stat reveal"><b data-count="2">0</b><span>model · PRO</span></div>
+      <div class="stat reveal"><b data-count="3">0</b><span>model · PREMIUM</span></div>
+      <div class="stat reveal"><b data-count="4">0</b><span>model · MASTER</span></div>
+    </div>
+    <p class="mini reveal">Paketler analiz araçlarını açar; ödül sıralamasında avantaj sağlamaz. Güncel fiyatlar uygulamadaki Abonelikler ekranındadır.</p>
+  </section>
+
+  <!-- SON ÇAĞRI -->
+  <section class="final" id="indir">
+    <div class="final-glow" aria-hidden="true"></div>
+    <img class="final-icon" src="img/logo.jpg" alt="" width="96" height="96">
+    <h2 class="reveal">İlk modelini kur,<br><span class="grad">kuralını veriyle sına.</span></h2>
+    <p class="reveal">WinwayStats'ı indir, Pisagol bölümünde "Pisagol'ünü kur"a dokun. Emin olmadığın ayarı olduğu gibi bırakabilirsin.</p>
+    <div class="cta center reveal">
+      <a class="btn magnet" href="https://apps.apple.com/app/id6830619789" target="_blank" rel="noopener">App Store</a>
+      <a class="btn btn-ghost magnet" href="https://play.google.com/store/apps/details?id=com.winwaystats.app" target="_blank" rel="noopener">Google Play</a>
+    </div>
+    <p class="fine reveal">18+ · Gerçek para yok · Coin satın alınamaz</p>
+  </section>
+
+  <!-- SSS -->
+  <section class="faq" id="sss">
+    <p class="eyebrow reveal">Sık sorulanlar</p>
+    <h2 class="reveal">Aklındaki sorular</h2>
+    <details class="reveal"><summary>Pisagol benim yerime mi tahmin seçiyor?</summary><p>Hayır. Koşulları sen yazarsın; Pisagol maçları izler ve koşullar oluştuğunda tahmini açar.</p></details>
+    <details class="reveal"><summary>Pisagol'ü kullanmak için ne gerekir?</summary><p>WinwayStats uygulamasını indirip üye olman yeterli. Yeni üyeler 11 gün ücretsiz dener; sonrasında PRO'da 2, PREMIUM'da 3, MASTER'da 4 model çalıştırabilirsin.</p></details>
+    <details class="reveal"><summary>Bir lig seçtiğimde Pisagol hangi maçlara bakar?</summary><p>O ligin analiz için yeterli verisi olan maçlarına. Analiz, maç başlamadan en çok 36 saat önce hazırlanır.</p></details>
+    <details class="reveal"><summary>Gol beklentisi nedir?</summary><p>Pisagol'ün maçtan önce hesapladığı, maçta kaç gol olabileceğine dair sayıdır. Takımların geçmiş maçları, ligin ortalaması ve iki takımın aralarındaki maçlar hesaba girer. Kuralına bir alt sınır yazarsan, beklentisi bu sınırın altında kalan maçlarda tahmin açılmaz.</p></details>
+    <details class="reveal"><summary>Koşullar oluşmuş gibi göründüğü hâlde neden tahmin açılmadı?</summary><p>En sık nedenler: oran aralığın dışındadır, gol beklentisi sınırın altındadır, golden sonraki bekleme sürüyordur, aynı tür o maçta zaten açılmıştır ya da bütçe veya günlük sınır dolmuştur.</p></details>
+    <details class="reveal"><summary>Hazır bir örnekle başlayabilir miyim?</summary><p>Evet. Örnek Pisagol'ün kuralları herkese açıktır; kurulumda onları başlangıç noktası yapıp istediğin gibi değiştirebilirsin.</p></details>
+    <details class="reveal"><summary>Bu sayfadaki sonuçlar neyi gösteriyor?</summary><p>Kullanıcıların kurduğu Pisagol modellerinin sonuçlanan bütün tahminlerini. Kazanılan ve kaybedilen her tahmin sayılır; hiçbiri ayıklanmaz. Sonuçlar coin cinsindendir, gerçek parayla ilgisi yoktur.</p></details>
+    <details class="reveal"><summary>Pisagol'ün tahminleri ödül kazandırır mı?</summary><p>Hayır. Pisagol'ün tahminleri aylık ödül sıralamasına girmez. Modellerin kendi sıralaması vardır ve orada ödül yoktur.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand"><b>Pisagol</b><span>Pisagol, WinwayStats uygulamasının bir özelliğidir.</span><span>Winway Veri Analizi ve Yazılım Danışmanlık Ltd. Şti.</span><span>© 2026 · 18+ · Gerçek para yok</span></div>
+  <nav aria-label="Pisagol"><h3>Pisagol</h3><a href="#nasil">Nasıl çalışır</a><a href="#sonuclar">Sonuçlar</a><a href="#ornekler">Örnek modeller</a><a href="#sss">Sık sorulanlar</a></nav>
+  <nav aria-label="WinwayStats"><h3>WinwayStats</h3><a href="https://winwaystats.com/">winwaystats.com</a><a href="https://winwaystats.com/durusumuz">Duruşumuz</a><a href="https://winwaystats.com/hakkimizda">Hakkımızda</a><a href="mailto:info@winway.com.tr">İletişim: info@winway.com.tr</a></nav>
+  <nav aria-label="Yasal"><h3>Yasal</h3><a href="https://winwaystats.com/gizlilik">Gizlilik Politikası</a><a href="https://winwaystats.com/kvkk">KVKK Aydınlatma Metni</a><a href="https://winwaystats.com/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a></nav>
+</footer>
+
+<script>window.PISAGOL_OZET={"genel":{"ilk":"2026-10-28T11:10:37.153195+00:00","net":1683326,"iade":4057,"oran":2.2,"yatan":42681796,"tahmin":40094,"kazanan":17953,"kaybeden":18084,"model_aktif":66,"model_toplam":93},"ornek":[{"ad":"Örnek Pisagol","net":125277,"iade":229,"oran":2.15,"seri":[["2026-11-27",6977],["2026-11-28",5407],["2026-11-29",10594],["2026-11-30",-287],["2026-12-01",9498],["2026-12-02",29826],["2026-12-03",38845],["2026-12-04",32088],["2026-12-05",31769],["2026-12-06",-23823],["2026-12-07",-11133],["2026-12-08",1940],["2026-12-09",5578],["2026-12-10",-2029],["2026-12-11",5964],["2026-12-12",16530],["2026-12-13",36286],["2026-12-14",43271],["2026-12-15",54539],["2026-12-16",54146],["2026-12-17",68696],["2026-12-18",51610],["2026-12-19",112112],["2026-12-20",122802],["2026-12-21",125277]],"yatan":3251540,"tahmin":2433,"kazanan":1075,"kaybeden":1129,"baslangic":"2026-11-27T20:38:26.370715+00:00"},{"ad":"Örnek model A","net":164328,"iade":125,"oran":2.03,"seri":[["2026-12-02",4063],["2026-12-03",14983],["2026-12-04",19325],["2026-12-05",37778],["2026-12-06",12360],["2026-12-07",22175],["2026-12-08",28818],["2026-12-09",37435],["2026-12-10",50283],["2026-12-11",70555],["2026-12-12",86210],["2026-12-13",110048],["2026-12-14",111785],["2026-12-15",109828],["2026-12-16",116755],["2026-12-17",134600],["2026-12-18",129028],["2026-12-19",143103],["2026-12-20",162948],["2026-12-21",164328]],"yatan":1928000,"tahmin":1514,"kazanan":765,"kaybeden":624,"baslangic":"2026-12-02T19:04:29.559368+00:00"},{"ad":"Örnek model B","net":190645,"iade":146,"oran":1.97,"seri":[["2026-10-28",4375],["2026-10-29",7558],["2026-10-30",7213],["2026-10-31",6193],["2026-11-01",21295],["2026-11-02",23475],["2026-11-03",24933],["2026-11-04",17558],["2026-11-05",22108],["2026-11-06",22040],["2026-11-07",39285],["2026-11-08",47723],["2026-11-09",46298],["2026-11-10",45250],["2026-11-11",43170],["2026-11-12",42740],["2026-11-13",45185],["2026-11-14",55740],["2026-11-15",56135],["2026-11-16",53635],["2026-11-17",52635],["2026-11-18",44995],["2026-11-20",44640],["2026-11-21",31890],["2026-11-22",34845],["2026-11-23",42715],["2026-11-24",48395],["2026-11-25",45355],["2026-11-26",45295],["2026-11-27",41540],["2026-11-28",60440],["2026-11-29",66355],["2026-11-30",67075],["2026-12-01",60510],["2026-12-02",69970],["2026-12-03",67500],["2026-12-04",69620],["2026-12-05",90715],["2026-12-06",83075],["2026-12-07",91005],["2026-12-08",100855],["2026-12-09",99820],["2026-12-10",113955],["2026-12-11",120450],["2026-12-12",127000],["2026-12-13",143205],["2026-12-14",146290],["2026-12-15",148660],["2026-12-16",151860],["2026-12-17",157840],["2026-12-18",156670],["2026-12-19",181720],["2026-12-20",190645]],"yatan":2404250,"tahmin":2210,"kazanan":1147,"kaybeden":917,"baslangic":"2026-10-28T17:39:58.771019+00:00"}],"guncel":"2026-12-21T12:50:00.088791+00:00","turler":[{"net":448113,"tur":"iy05","iade":166,"oran":1.97,"yatan":11521585,"tahmin":11964,"kazanan":6305,"kaybeden":5493},{"net":156917,"tur":"ms15","iade":88,"oran":2.11,"yatan":9071206,"tahmin":7303,"kazanan":3523,"kaybeden":3692},{"net":116154,"tur":"ms20","iade":1607,"oran":2.3,"yatan":4967512,"tahmin":5376,"kazanan":1710,"kaybeden":2059},{"net":368288,"tur":"ms10","iade":1469,"oran":2.21,"yatan":6339501,"tahmin":3814,"kazanan":1173,"kaybeden":1172},{"net":166848,"tur":"iy15","iade":102,"oran":2.47,"yatan":2135433,"tahmin":3555,"kazanan":1639,"kaybeden":1814},{"net":73875,"tur":"ms25","iade":41,"oran":2.14,"yatan":2380000,"tahmin":2757,"kazanan":1327,"kaybeden":1389},{"net":445370,"tur":"ms05","iade":23,"oran":2,"yatan":4919418,"tahmin":2682,"kazanan":1488,"kaybeden":1171},{"net":13568,"tur":"ms30","iade":520,"oran":2.12,"yatan":749386,"tahmin":1419,"kazanan":441,"kaybeden":458},{"net":-105806,"tur":"iy25","iade":41,"oran":4.45,"yatan":597755,"tahmin":1224,"kazanan":347,"kaybeden":836}],"siralama":{"bu_ay":[{"net":164328,"puan":428.18,"sira":1,"tahmin":1514,"kazanan":765,"kaybeden":624},{"net":98815,"puan":327.6,"sira":2,"tahmin":681,"kazanan":416,"kaybeden":234},{"net":123570,"puan":291.71,"sira":3,"tahmin":838,"kazanan":446,"kaybeden":341},{"net":96815,"puan":265.05,"sira":4,"tahmin":1828,"kazanan":785,"kaybeden":806},{"net":44740,"puan":175.74,"sira":5,"tahmin":557,"kazanan":304,"kaybeden":225},{"net":39925,"puan":114.35,"sira":6,"tahmin":555,"kazanan":245,"kaybeden":241},{"net":37051,"puan":107.29,"sira":7,"tahmin":373,"kazanan":161,"kaybeden":192},{"net":23075,"puan":91.22,"sira":8,"tahmin":372,"kazanan":188,"kaybeden":184},{"net":28968,"puan":83.55,"sira":9,"tahmin":970,"kazanan":431,"kaybeden":440},{"net":19893,"puan":71.27,"sira":10,"tahmin":285,"kazanan":131,"kaybeden":132}],"gecen_ay":[{"net":94815,"puan":319.22,"sira":1,"tahmin":2608,"kazanan":1295,"kaybeden":1117},{"net":217575,"puan":259.54,"sira":2,"tahmin":2152,"kazanan":970,"kaybeden":967},{"net":98685,"puan":249.74,"sira":3,"tahmin":1447,"kazanan":655,"kaybeden":621},{"net":130330,"puan":212.44,"sira":4,"tahmin":3301,"kazanan":1351,"kaybeden":1468},{"net":60883,"puan":169.9,"sira":5,"tahmin":1185,"kazanan":601,"kaybeden":503},{"net":103440,"puan":91.68,"sira":6,"tahmin":430,"kazanan":182,"kaybeden":162},{"net":40263,"puan":83.5,"sira":7,"tahmin":1697,"kazanan":758,"kaybeden":818},{"net":22280,"puan":66.38,"sira":8,"tahmin":381,"kazanan":220,"kaybeden":152},{"net":30120,"puan":65.92,"sira":9,"tahmin":542,"kazanan":230,"kaybeden":240},{"net":24183,"puan":65.82,"sira":10,"tahmin":228,"kazanan":104,"kaybeden":103}],"en_az_tahmin":10}};window.PISAGOL_API={"url":"https://gvpyzzcbcvlwrqhcnrqf.supabase.co","key":"sb_publishable_IoXxY_9W4YiY8y_cW0Ztng_InPR04BO"};</script>
+<script src="pisagol.js?v=978c756b7c"></script>
+<script src="site.js?v=bb4c24af3e" defer></script>
+</body>
+</html>
