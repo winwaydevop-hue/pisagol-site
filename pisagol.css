@@ -273,3 +273,29 @@
   .i10-tur .tur .bar{grid-column:1/-1;order:5}
   .i10-tur .tur small{display:inline;margin-left:4px}
 }
+
+/* Rehber yazıları (2026-12-22; scripts/pisagol-rehber.mjs) */
+.yazi{max-width:760px;margin:0 auto;padding:clamp(120px,14vw,160px) 24px 40px}
+.yazi-genis{max-width:1040px;padding-bottom:20px}
+.yazi .yol{font-size:14px;color:var(--muted);margin:0 0 18px}.yazi .yol a{color:var(--green)}
+.yazi h1{font-family:Mont,sans-serif;font-weight:900;font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px}
+.yazi .ozet{font-size:clamp(18px,1.8vw,21px);color:var(--muted);margin:0 0 36px}
+.yazi h2{font-family:Mont,sans-serif;font-weight:800;font-size:clamp(22px,2.4vw,27px);margin:44px 0 12px;letter-spacing:-.01em}
+.yazi p,.yazi li{font-size:18px;line-height:1.7;color:#d5e0d6}
+.yazi strong{color:var(--text)}.yazi em{color:var(--green);font-style:normal;font-weight:600}
+.yazi ul,.yazi ol{padding-left:22px;margin:0 0 18px}.yazi li{margin:6px 0}.yazi li::marker{color:var(--green);font-weight:700}
+.yz-tablo{overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;margin:22px 0;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.yz-tablo table{border-collapse:collapse;width:100%;font-size:16px;min-width:520px}
+.yz-tablo th,.yz-tablo td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
+.yz-tablo th{color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.yz-tablo tr:last-child td{border-bottom:0}.yz-tablo td:first-child{font-weight:700;white-space:nowrap}
+.ilgili{margin:48px 0 0;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.ilgili h3{margin:0 0 12px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.ilgili a{display:block;padding:10px 0;border-top:1px solid var(--line);font-weight:700;color:var(--text)}.ilgili a:first-of-type{border-top:0}
+.ilgili a::after{content:" →";color:var(--green)}
+.rehber-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;max-width:1040px;margin:0 auto;padding:0 24px 40px}
+.rehber-liste a{display:block;padding:26px;border:1px solid var(--line);border-radius:20px;background:var(--card);transition:border-color .2s,transform .2s}
+.rehber-liste a:hover{border-color:var(--green2);transform:translateY(-3px)}
+.rehber-liste b{display:block;font-family:Mont,sans-serif;font-size:20px;line-height:1.25;margin:0 0 10px}
+.rehber-liste span{color:var(--muted);font-size:15px}
+.rehber-liste i{display:block;font-style:normal;color:var(--green);font-weight:700;font-size:13px;letter-spacing:.14em;margin-bottom:10px}

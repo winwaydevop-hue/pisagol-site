@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gol beklentisi (xG) nedir? Tahmin modelinde nasıl kullanılır · Pisagol</title>
+<meta name="description" content="xG, bir maçta kaç gol olabileceğine dair bir sayıdır. Pisagol her maçın xG'sini kendi hesaplar; sen modeline bir sınır yazarsın, gerisini o yapar.">
+<link rel="canonical" href="https://pisagol.com/gol-beklentisi/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pisagol">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Gol beklentisi (xG) nedir? Tahmin modelinde nasıl kullanılır · Pisagol">
+<meta property="og:description" content="xG, bir maçta kaç gol olabileceğine dair bir sayıdır. Pisagol her maçın xG'sini kendi hesaplar; sen modeline bir sınır yazarsın, gerisini o yapar.">
+<meta property="og:url" content="https://pisagol.com/gol-beklentisi/">
+<meta property="og:image" content="https://pisagol.com/img/paylas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b110c">
+<link rel="icon" href="../img/logo.jpg">
+<link rel="apple-touch-icon" href="../img/logo.jpg">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/Montserrat.woff2" crossorigin>
+<link rel="stylesheet" href="../ortak.css?v=0cf00b5fde">
+<link rel="stylesheet" href="../ana.css?v=3c35686583">
+<link rel="stylesheet" href="../pisagol.css?v=f67c763262">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Gol beklentisi (xG) nedir?","description":"xG, bir maçta kaç gol olabileceğine dair bir sayıdır. Pisagol her maçın xG'sini kendi hesaplar; sen modeline bir sınır yazarsın, gerisini o yapar.","inLanguage":"tr-TR","mainEntityOfPage":"https://pisagol.com/gol-beklentisi/","image":"https://pisagol.com/img/paylas.jpg","dateModified":"2026-12-22","author":{"@type":"Organization","name":"Pisagol","url":"https://pisagol.com/"},"publisher":{"@type":"Organization","name":"Winway Veri Analizi ve Yazılım Danışmanlık LTD. ŞTİ.","logo":{"@type":"ImageObject","url":"https://pisagol.com/img/logo.jpg"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pisagol","item":"https://pisagol.com/"},{"@type":"ListItem","position":2,"name":"Rehber","item":"https://pisagol.com/rehber/"},{"@type":"ListItem","position":3,"name":"Gol beklentisi (xG) nedir?","item":"https://pisagol.com/gol-beklentisi/"}]}]}</script>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="../"><img src="../img/logo.jpg" alt="" width="34" height="34"><span>PISA<b>GOL</b></span></a>
+  <nav class="links"><a href="../#nedir">Nasıl çalışır</a><a href="../#sonuclar">Sonuçlar</a><a href="../rehber/">Rehber</a><a href="../#sss">Sorular</a></nav>
+  <div class="nav-right"><a class="btn btn-sm" href="#indir"><span class="uzun">Uygulamayı indir</span><span class="kisa">İndir</span></a></div>
+</header>
+<main id="top">
+<article class="yazi">
+<p class="yol"><a href="../">Pisagol</a> › <a href="../rehber/">Rehber</a></p>
+<h1>Gol beklentisi (xG) nedir?</h1>
+<p class="ozet">xG, İngilizce &quot;expected goals&quot; yani gol beklentisinin kısaltmasıdır: bir maçta kaç gol olabileceğine dair bir sayı. Sayı büyüdükçe maçta daha çok gol olması beklenir. Ama bir beklentidir, kesinlik değildir: xG'si yüksek bir maç golsüz bitebilir, düşük bir maçta beş gol olabilir.</p>
+<h2>Pisagol'ün xG'si neden farklı?</h2>
+<p>Futbol yayınlarında ve istatistik sitelerinde gördüğün xG genellikle maç oynanırken, atılan şutlardan hesaplanır ve maçtan sonra konuşulur. Pisagol'ün gol beklentisi ise maç başlamadan, Pisagol'ün kendi analiz motoruyla hesaplanır; ilk yarı ve maç sonu için ayrı ayrı. Bu yüzden başka bir yerde gördüğün xG sayısıyla aynı olmak zorunda değildir.</p>
+<h2>Pisagol modelinde nasıl kullanılır?</h2>
+<p>Pisagol her maçın xG'sini tek tek sana göstermez; sen maç maç sayı kontrol etmezsin. Bunun yerine modeline genel bir sınır yazarsın: &quot;xG'si en az şu kadar olan maçlarda tahmin aç.&quot; Pisagol seçtiğin liglerdeki ve maçlardaki her karşılaşmanın xG'sini kendisi hesaplar, senin sınırınla karşılaştırır ve kuralına uyan maçlarda çalışır. Yani sen bir kez karar verirsin, maç maç kontrolü Pisagol yapar.</p>
+<ul><li><strong>Her tahmin türünün kendi sınırı vardır.</strong> İY 0,5 Üst için bir sınır, MS 2,5 Üst için başka bir sınır yazabilirsin. İlk yarı tahminleri ilk yarı xG'sine, maç sonu tahminleri maç sonu xG'sine bakar.</li><li><strong>Başlangıç değerleri hazırdır.</strong> Yeni bir tahmin türü açtığında sınır ilk yarıda 0,90, maç sonunda 1,20 olarak gelir. İstersen olduğu gibi bırakır, istersen değiştirirsin.</li><li><strong>Sınır, tahmin açılmasının şartlarından biridir.</strong> Skor ve oran tutsa bile xG'si sınırın altında kalan maçta tahmin açılmaz. Örnek: İY 0,5 Üst için sınır 0,90. İlk yarı xG'si 0,75 olan maçta tahmin açılmaz; 1,05 olan maçta açılır.</li><li><strong>Sınırı yükseltirsen</strong> daha az maçta tahmin açılır; <strong>düşürürsen</strong> daha çok maçta.</li><li><strong>Sınırı sıfır yaparsan</strong> xG'ye hiç bakılmaz; model sadece skora ve oran aralığına göre çalışır.</li></ul>
+<h2>Hangi sınırı seçmeli?</h2>
+<p>Doğru bir sayı yoktur; modelinin sonuçlarına bakarak karar verirsin. Pisagol her tahmini kaydettiği için sınırı değiştirdiğinde sonuçların nasıl değiştiğini sayılarla görürsün.</p>
+<h2>Sık sorulan</h2>
+<ul><li><em>İlk yarı ve maç sonu için ayrı sınır yazabilir miyim?</em> Evet, her tahmin türünün kendi sınırı vardır.</li></ul>
+<nav class="ilgili" aria-label="İlgili yazılar"><h3>İlgili yazılar</h3><a href="../tahmin-modeli-kur/">Kafandaki kuralı modele çevir</a><a href="../tahmin-turleri/">Tahmin türleri rehberi</a></nav>
+</article>
+<section class="final" id="indir">
+  <img class="final-icon" src="../img/logo.jpg" alt="" width="80" height="80">
+  <h2>İlk modelini kur,<br><span class="grad">kuralını veriyle sına.</span></h2>
+  <div class="cta center">
+    <a class="btn" href="https://apps.apple.com/app/id6830619789" data-magaza="app_store" target="_blank" rel="noopener">App Store</a>
+    <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.winwaystats.app" data-magaza="google_play" target="_blank" rel="noopener">Google Play</a>
+  </div>
+  <p class="fine">Pisagol, WinwayStats uygulamasının bir özelliğidir. Coin gerçek para değildir, satın alınamaz, paraya çevrilemez. 18+</p>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-brand"><b>Pisagol</b><span>Pisagol, WinwayStats uygulamasının bir özelliğidir.</span><span>Winway Veri Analizi ve Yazılım Danışmanlık Ltd. Şti.</span><span>© 2026 · 18+ · Gerçek para yok</span></div>
+  <nav aria-label="Rehber"><h3>Rehber</h3><a href="../tahmin-modeli-kur/">Kafandaki kuralı modele çevir</a><a href="../gol-beklentisi/">Gol beklentisi (xG) nedir?</a><a href="../oran-araligi/">Oran aralığı nedir, modelde nasıl seçilir?</a><a href="../dakika-araligi/">Dakika aralığı: ne zaman eklenir, ne zaman serbest bırakılır?</a><a href="../iy-05-ust-modeli/">İlk yarı 0,5 Üst modeli adım adım</a><a href="../tahmin-turleri/">Tahmin türleri rehberi: İY ve MS gol çizgileri</a></nav>
+  <nav aria-label="WinwayStats"><h3>WinwayStats</h3><a href="https://winwaystats.com/">winwaystats.com</a><a href="https://winwaystats.com/durusumuz">Duruşumuz</a><a href="https://winwaystats.com/hakkimizda">Hakkımızda</a><a href="mailto:info@winway.com.tr">İletişim: info@winway.com.tr</a></nav>
+  <nav aria-label="Yasal"><h3>Yasal</h3><a href="https://winwaystats.com/gizlilik">Gizlilik Politikası</a><a href="https://winwaystats.com/kvkk">KVKK Aydınlatma Metni</a><a href="https://winwaystats.com/kullanici-sozlesmesi">Kullanıcı Sözleşmesi</a><a href="#" data-cerez="ayar">Çerez tercihleri</a></nav>
+</footer>
+<link rel="stylesheet" href="../cerez.css?v=844dd70211">
+<div id="cerez-bant" class="cerez" role="region" aria-label="Çerez tercihleri" hidden><div class="wrap"><p>Hizmetimizi geliştirmek ve reklamlarımızın etkisini ölçmek için çerez kullanıyoruz. Kabul etmezsen bu çerezler yüklenmez. <a href="https://winwaystats.com/gizlilik">Gizlilik Politikası</a></p><div class="cerez-btns"><button type="button" class="secondary" data-cerez="red">Reddet</button><button type="button" class="secondary" data-cerez="kabul">Kabul et</button></div></div></div>
+<script src="../cerez.js?v=80df89eff5" data-pixel="1210208118245576" defer></script>
+</body>
+</html>
