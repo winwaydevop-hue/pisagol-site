@@ -67,7 +67,7 @@
         '<div><dt>Tahmin</dt><dd>' + esc(nf.format(num(m.tahmin))) + '</dd></div>' +
         '<div><dt>Kazanma oranı</dt><dd>' + esc(pct.format(rate(m.kazanan, m.kaybeden))) + '</dd></div>' +
         '<div><dt>Ortalama oran</dt><dd>' + (m.oran == null ? '–' : esc(nf2.format(num(m.oran)))) + '</dd></div>' +
-        '<div><dt>En düşük birikimli</dt><dd>' + esc(signed(dip)) + '</dd></div>' +
+        '<div><dt>En dip nokta</dt><dd>' + esc(signed(dip)) + '</dd></div>' +
         '</dl></article>';
     }).join('');
   }
@@ -100,7 +100,7 @@
       '<div><b>' + (m.oran == null ? '–' : esc(nf2.format(num(m.oran)))) + '</b><span>ortalama oran</span></div>' +
       '<div><b class="' + cls(m.net) + '">' + esc(signed(m.net)) + ' ₵</b><span>net coin</span></div>' +
       '</div>' +
-      (seri.length > 1 ? '<div class="i10-grafik"><div class="i10-grafik-ust"><span>Birikimli net, gün gün</span><span>En düşük: ' + esc(signed(dip)) + ' ₵</span></div>' + chart(seri) + '</div>' : '') +
+      (seri.length > 1 ? '<div class="i10-grafik"><div class="i10-grafik-ust"><span>Birikimli net, gün gün</span><span>En dip nokta: ' + esc(signed(dip)) + ' ₵</span></div>' + chart(seri) + '</div>' : '') +
       '<div class="turlar i10-tur"><div class="tur-baslik"><span>Tahmin türü</span><span>Tahmin</span><span>Kazanma oranı</span><span>Ort. oran</span><span>Net</span></div>' +
       (m.turler || []).map(turSatir).join('') + '</div>';
   }
